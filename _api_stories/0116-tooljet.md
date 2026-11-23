@@ -1,7 +1,7 @@
 ---
-title: Build a Patient Flow Board With ToolJet MCP for bed managers
-link: https://blog.tooljet.com/patient-flow-board-app/
-published: '2026-10-07'
+title: Build a Damage Triage Console With ToolJet MCP for Depot Teams
+link: https://blog.tooljet.com/damage-triage-console-app/
+published: '2026-10-16'
 provider: tooljet
 repo: https://github.com/api-evangelist/tooljet
 domain: blog.tooljet.com
