@@ -1,7 +1,7 @@
 ---
-title: Manage Your APIs, Developer Portal And AI Traffic With Kong
-link: http://apievangelist.com/2026/11/19/manage-your-apis-developer-portal-and-ai-traffic-with-kong/
-published: '2026-11-19'
+title: Turn An OpenAPI Into MCP Tools And Agent Skills, And Know What To Fix First
+link: http://apievangelist.com/2026/11/26/turn-an-openapi-into-mcp-tools-and-agent-skills-and-know-what-to-fix-first/
+published: '2026-11-26'
 provider: api-evangelist
 repo: https://github.com/api-evangelist/api-evangelist
 domain: apievangelist.com

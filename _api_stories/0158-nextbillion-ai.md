@@ -1,7 +1,7 @@
 ---
-title: 'Model Context Protocol (MCP) Explained: A Beginner’s Guide to AI Tool Integration'
-link: https://nextbillion.ai/blog/model-context-protocol-mcp-explained
-published: '2026-10-27'
+title: 'MCP vs Function Calling: Understanding Two Ways AI Uses External Tools'
+link: https://nextbillion.ai/blog/mcp-vs-function-calling
+published: '2026-11-02'
 provider: nextbillion-ai
 repo: https://github.com/api-evangelist/nextbillion-ai
 domain: nextbillion.ai

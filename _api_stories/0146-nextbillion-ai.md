@@ -1,7 +1,7 @@
 ---
-title: 'MCP Clients Explained: How AI Applications Connect to MCP Servers'
-link: https://nextbillion.ai/blog/mcp-clients-how-ai-applications-connect-to-mcp-servers
-published: '2026-10-29'
+title: How MCP Tools Enable AI Models to Interact With External Systems
+link: https://nextbillion.ai/blog/mcp-tools-explained
+published: '2026-11-04'
 provider: nextbillion-ai
 repo: https://github.com/api-evangelist/nextbillion-ai
 domain: nextbillion.ai
