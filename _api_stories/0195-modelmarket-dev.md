@@ -1,8 +1,7 @@
 ---
-title: 'Two public records of MCP tool definitions, one day, 23,190 servers: where
-  they agree'
-link: https://modelmarket.dev/blog/two-public-records-of-mcp-tool-definitions-one-day-23190-servers-where-they-agree/
-published: '2026-10-31'
+title: Same MCP version. Different tool description. Who signed it?
+link: https://modelmarket.dev/blog/same-mcp-version-different-tool-description-who-signed-it/
+published: '2026-11-11'
 provider: modelmarket-dev
 repo: https://github.com/api-evangelist/modelmarket-dev
 domain: modelmarket.dev
